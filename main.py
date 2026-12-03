@@ -12,9 +12,11 @@ written byte-exactly, with no trailing newline.
 import os
 
 # The title makes it read as a boss's name rather than a bare act;
-# the deed names the apex threat a final encounter should carry.
+# the deed names the apex threat a final encounter should carry:
+# omnicide, the killing of all life — the maximum stake a last
+# encounter can carry, strictly containing god-killing in scale.
 TITLE = "The"
-DEED = "Deicide"
+DEED = "Omnicide"
 
 NAME = TITLE + " " + DEED
 

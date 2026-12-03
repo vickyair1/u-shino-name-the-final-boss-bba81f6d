@@ -8,14 +8,16 @@ Entry for the [make.fun bounty "Name the Final Boss"](https://make.fun/bounty/u-
 
 ## The name
 
-> The Deicide
+> The Omnicide
 
-Two words, 11 characters. Deicide is the killing of a god — the
-apex threat a last encounter should carry. Spoken aloud it lands
-with weight (DEE-i-side: a long vowel into a hard close), it is
-short enough to repeat days later, and it hints at scale and
-menace without explaining itself: whatever waits at the end of
-the game kills gods, or demands that you do. It is a single rare
+Two words, 12 characters. Omnicide is the killing of all life —
+the maximum stake a last encounter can carry, strictly containing
+god-killing in scale. Spoken aloud it lands with weight
+(OM-ni-side: an open-vowel hammer into a hard close, with no
+"decide" homophone blur), it is short enough to repeat days later
+("omni-" is everyday vocabulary), and it hints at scale and menace
+without explaining itself: whatever waits at the end of the game
+ends everything, or demands that you stop it. It is a single rare
 English word, not a blend of familiar fantasy or sci-fi name
 parts, and no entry in the field uses it.
 
